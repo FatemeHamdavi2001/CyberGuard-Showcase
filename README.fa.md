@@ -27,6 +27,12 @@
   <img alt="کد خصوصی" src="https://img.shields.io/badge/Source-Private-6e7781?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
+<p>
+  <a href="https://cyber-guard-blond-eight.vercel.app/"><img alt="مشاهده نسخه زنده" src="https://img.shields.io/badge/Live%20Demo-cyber--guard--blond--eight.vercel.app-E2C582?style=for-the-badge&logo=vercel&logoColor=08111E" /></a>
+</p>
+
+<p><sub>نکته: لینک زنده فقط صفحه ورود عمومی سامانه را نمایش می‌دهد و اطلاعات ورود نمایشی اینجا منتشر نشده است.</sub></p>
+
 </div>
 
 <div dir="rtl">

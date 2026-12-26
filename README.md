@@ -27,6 +27,12 @@ Bachelor's Capstone Project · Computer Science · Malayer University
   <img alt="Private Source" src="https://img.shields.io/badge/Source-Private-6e7781?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
+<p>
+  <a href="https://cyber-guard-blond-eight.vercel.app/"><img alt="Live Demo" src="https://img.shields.io/badge/Live%20Demo-cyber--guard--blond--eight.vercel.app-E2C582?style=for-the-badge&logo=vercel&logoColor=08111E" /></a>
+</p>
+
+<p><sub>Note: The live link shows the public login workspace only; demo credentials are not published here.</sub></p>
+
 </div>
 
 ---
