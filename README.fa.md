@@ -23,7 +23,7 @@
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img alt="۷۰ آزمون خودکار" src="https://img.shields.io/badge/Automated%20Tests-70%20Passing-1BC4B8?style=for-the-badge&logo=checkmarx&logoColor=white" />
+  <img alt="آزمون‌های خودکار" src="https://img.shields.io/badge/Automated%20Tests-Passing-1BC4B8?style=for-the-badge&logo=checkmarx&logoColor=white" />
   <img alt="کد خصوصی" src="https://img.shields.io/badge/Source-Private-6e7781?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
@@ -52,7 +52,7 @@
 | **مدیریت چرخه عمر رخداد** | ثبت ساختارمند، پیگیری و مدیریت چرخه عمر رخدادهای امنیتی در یک فضای کاری منظم |
 | **مفهوم دسترسی مبتنی بر نقش** | جداسازی شفاف میان مدیریت سامانه، بررسی تحلیلگر و مشاهده صرفاً خواندنی |
 | **معماری قابل نگهداری** | معماری تمیز Django همراه با پایگاه داده PostgreSQL، طراحی‌شده برای اطمینان و نگهداری بلندمدت |
-| **قابلیت اطمینان تأییدشده** | رفتار اصلی سامانه با مجموعه‌ای از ۷۰ آزمون خودکار اعتبارسنجی شده است |
+| **قابلیت اطمینان تأییدشده** | رفتار اصلی سامانه با مجموعه‌ای از آزمون‌های خودکار اعتبارسنجی شده است |
 | **رابط کاربری وب** | رابط تمیز HTML و CSS با تمرکز بر خوانایی برای کار روزمره با رخدادها |
 
 ---
@@ -63,11 +63,11 @@
 
 **نظم مهندسی:**
 
-- **توسعه آزمون‌محور:** ۷۰ آزمون خودکار جریان‌های اصلی کار را تأیید می‌کنند
+- **توسعه آزمون‌محور:** آزمون‌های خودکار جریان‌های اصلی کار را تأیید می‌کنند
 - **لایه داده مطمئن:** PostgreSQL همراه با یکپارچگی داده و روند مهاجرت‌های Django
 - **مسیر نمونه‌سازی:** استفاده از SQLite در نمونه‌سازی اولیه و PostgreSQL برای پیکربندی کامل
 - **تفکیک شفاف مسئولیت‌ها:** هر نقش دسترسی مسئولیت مشخص و روشنی دارد
-- **پشتوانه آکادمیک:** طراحی، مستندسازی و دفاع‌شده به‌عنوان پروژه کارشناسی
+- **پشتوانه آکادمیک:** طراحی، مستندسازی به‌عنوان پروژه کارشناسی، تحویل‌شده به استاد راهنما، دفاع در پیش است
 
 ---
 
@@ -90,7 +90,7 @@ flowchart LR
 | **فریم‌ورک وب** | Django |
 | **پایگاه داده** | PostgreSQL (استفاده از SQLite در نمونه‌سازی اولیه) |
 | **فرانت‌اند** | HTML / CSS |
-| **تست** | مجموعه آزمون خودکار (۷۰ آزمون) |
+| **تست** | مجموعه آزمون خودکار |
 
 ---
 
